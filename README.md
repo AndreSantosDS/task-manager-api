@@ -14,9 +14,9 @@ API RESTful para gerenciamento de tarefas organizadas por projetos, com autentic
 
 ```
 src/
-├── app.ts                  # Configuração do Express e rotas
-├── server.ts               # Inicialização do servidor
-├── config/                 # Configurações gerais (ex: JWT)
+├── app.ts                  
+├── server.ts               
+├── config/                 
 └── modules/
     ├── middlewares/
     │   └── auth.middleware.ts
